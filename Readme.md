@@ -165,7 +165,7 @@ The dashboard was organised around the major business areas:
 ![Operation Analysis](Screenshots/OPERATION 1.png)
 ![Operation Analysis](Screenshots/OPERATION 2.png)
 
-Data Quality Considerations
+## Data Quality Considerations
 
 The project included financial validation and geographical consistency checks.
 1. The order amount calculation was validated against its component values, with all 30,000 records matching within a tolerance of 0.01.
