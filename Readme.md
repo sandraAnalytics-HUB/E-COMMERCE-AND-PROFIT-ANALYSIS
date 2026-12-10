@@ -163,7 +163,7 @@ The dashboard was organised around the major business areas:
 ### Operations Analysis
 
 ![Operation Analysis 1](Dashboard%20Screenshots/Operation_Analysis_1.png)
-![Operation Analysis 2](Dasboard%20Screenshots/Operation_Analysis_2.png)
+![Operation Analysis 2](Dashboard%20Screenshots/Operation_Analysis_2.png)
 
 ## Data Quality Considerations
 
