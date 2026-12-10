@@ -148,22 +148,22 @@ The dashboard was organised around the major business areas:
 
 ### Sales Performance
 
-![Sales performance](Screenshots/Sales_performance.png)
+![Sales Performance](Dashboard%20Screenshots/Sales_Performance.png)
 
 ### Customer Analysis
 
-![Customer behaviour 1](Screenshots/Customer_behaviour_1.png)
-![Customer behaviour 2](Screenshots/Customer_behaviour_2.png)
+![Customer behaviour 1](Dashboard%20Screenshots/Customer_Behaviour_1.png)
+![Customer behaviour 2](Dashboard%20Screenshots/Customer_Behaviour_2.png)
 
 ### Product Performance
 
-![Product Performance 1](Screenshots/Product_performance_1.png)
-![Product Performance 2](Screenshots/Product_performance_2.png)
+![Product Performance 1](Dashboard%20Screenshots/Product_Performance_1.png)
+![Product Performance 2](Dashboard%20Screenshots/Product_Performance_2.png)
 
 ### Operations Analysis
 
-![Operation Analysis 1](Screenshots/Operation_Analysis_1.png)
-![Operation Analysis 2](Screenshots/Operation_Analysis_2.png)
+![Operation Analysis 1](Dashboard%20Screenshots/Operation_Analysis_1.png)
+![Operation Analysis 2](Dasboard%20Screenshots/Operation_Analysis_2.png)
 
 ## Data Quality Considerations
 
